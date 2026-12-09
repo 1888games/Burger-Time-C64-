@@ -72,6 +72,7 @@ MAIN: {
 	Pal: 
 
 		jsr IRQ.DisableCIA
+		jsr IRQ.DisableRestore
 		jsr SaveKernalZPOnly
 
 		jsr UTILITY.BankOutKernalAndBasic

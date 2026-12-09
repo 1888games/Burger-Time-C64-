@@ -14,6 +14,8 @@
 
 .label PROCESSOR_PORT = 		$01
 .label INTERRUPT_VECTOR = 		$fffe
+.label NMI_VECTOR = 			$fffa
+.label KERNAL_NMI_VECTOR = 		$0318
 .label JOY_PORT_2 = 			$dc00
 
 .label SCREEN_RAM = 			$c000
